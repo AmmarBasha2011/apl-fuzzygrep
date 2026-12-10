@@ -1,20 +1,20 @@
 {
-  "name": "fuzzygrep",
-  "package": "fuzzygrep",
-  "version": "1.0.0",
-  "title": "مكتبة fuzzygrep للغة APL",
-  "description": "مكتبة fuzzygrep للغة APL. كلمات عربية للغة APL تلف حزمة fuzzygrep.",
-  "entry": "fuzzygrep_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fuzzygrep"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fuzzygrep"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fuzzygrep"
+ "name": "fuzzygrep",
+ "package": "fuzzygrep",
+ "version": "1.0.0",
+ "title": "مكتبة fuzzygrep للغة APL",
+ "description": "بحث ضبابي تفاعلي في JSON وCSV بأسماء عربية: إحصاءات التخزين المؤقت ومسحه.",
+ "entry": "fuzzygrep_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fuzzygrep"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fuzzygrep"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fuzzygrep"
 }
